@@ -19,7 +19,7 @@ I'm currently learning and improving my skills in
 
 ---
 
-### github 
+### Github 
 
 <div align="center">
 
