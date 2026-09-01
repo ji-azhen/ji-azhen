@@ -9,13 +9,13 @@
 
 ---
 
-### stack
+## About Me 🌻
 
-<div align="center">
+Hi! I'm **Ji Azhen**, a developer who enjoys turning ideas
+into websites, applications, and creative digital projects.
 
-<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,vite,nodejs,express,mysql,git,github,vscode,figma&theme=dark" />
-
-</div>
+I'm currently learning and improving my skills in
+**web development, programming, UI/UX, and software development.**
 
 ---
 
@@ -37,25 +37,11 @@
 
 </div>
 
----
-
-### top repositories
-
 <div align="center">
 
 <img src="https://github-stats-card-generator.vercel.app/api/svg?username=ji-azhen&type=top-repos&theme=tokyonight" />
 
 </div>
-
----
-
-## About Me 🌻
-
-Hi! I'm **Ji Azhen**, a developer who enjoys turning ideas
-into websites, applications, and creative digital projects.
-
-I'm currently learning and improving my skills in
-**web development, programming, UI/UX, and software development.**
 
 ---
 
