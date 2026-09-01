@@ -23,21 +23,21 @@ I'm currently learning and improving my skills in
 
 <div align="center">
 
-<img src="https://github-stats-card-generator.vercel.app/api/svg?username=ji-azhen&theme=graywhite&chart=bars" />
+<img src="https://github-stats-card-generator.vercel.app/api/svg?username=ji-azhen&theme=tokyonight&chart=bars" />
 
-<img src="https://github-stats-card-generator.vercel.app/api/svg?username=ji-azhen&type=languages&theme=graywhite&chart=bars" />
-
-</div>
-
-<div align="center">
-
-<img src="https://github-stats-card-generator.vercel.app/api/svg?username=ji-azhen&type=contributions&theme=graywhite" />
+<img src="https://github-stats-card-generator.vercel.app/api/svg?username=ji-azhen&type=languages&theme=tokyonight&chart=bars" />
 
 </div>
 
 <div align="center">
 
-<img src="https://github-stats-card-generator.vercel.app/api/svg?username=ji-azhen&type=top-repos&theme=graywhite" />
+<img src="https://github-stats-card-generator.vercel.app/api/svg?username=ji-azhen&type=contributions&theme=tokyonight" />
+
+</div>
+
+<div align="center">
+
+<img src="https://github-stats-card-generator.vercel.app/api/svg?username=ji-azhen&type=top-repos&theme=tokyonight" />
 
 </div>
 
