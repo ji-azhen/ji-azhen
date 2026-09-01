@@ -19,7 +19,7 @@ I'm currently learning and improving my skills in
 
 ---
 
-### github
+### github 
 
 <div align="center">
 
@@ -40,6 +40,12 @@ I'm currently learning and improving my skills in
 <img src="https://github-stats-card-generator.vercel.app/api/svg?username=ji-azhen&type=top-repos&theme=tokyonight" />
 
 </div>
+
+---
+
+### Fun Fact
+
+I am also a short story writer, digital designer, and musician who is still learning a lot. I hope to participate in many events in the future.
 
 ---
 
