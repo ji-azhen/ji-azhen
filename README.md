@@ -16,6 +16,7 @@ into websites, applications, and creative digital projects.
 
 I'm currently learning and improving my skills in
 **web development, programming, UI/UX, and software development.**
+Beyond the world of coding, I am also studying music and the arts focusing on traditional drawing and painting, digital art, and creative layout design.
 
 ---
 
