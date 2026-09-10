@@ -42,12 +42,6 @@ I'm currently learning and improving my skills in **web development, programming
 
 ---
 
-### Fun Fact
-
-I am also a short story writer, digital designer, and musician who is still learning a lot. I hope to participate in many events in the future.
-
----
-
 <div align="center">
 
 ### Thanks for stopping by!
